@@ -1,5 +1,5 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 01-02-2026
+### DATE: 07-02-2026
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -28,11 +28,9 @@ for this purpose.
 
 ### Output:
 
-<img width="1336" height="531" alt="644319130-b005b7f7-460f-480c-9029-edb29c49d446" src="https://github.com/user-attachments/assets/fc03e7be-7772-4987-8a5d-95e98b343df2" />
-
-<img width="1335" height="512" alt="644319579-f149ff05-48e0-440f-a708-27e82e1416b8" src="https://github.com/user-attachments/assets/75228f28-ffe4-4d5a-8ced-b74d3cc343d7" />
-
-<img width="1132" height="802" alt="644320129-8f243a72-a7fb-42d5-8f76-0088b8607169" src="https://github.com/user-attachments/assets/096c5c8a-1919-478f-9f06-8f36fe6f92c2" />
+<img width="1917" height="1197" alt="Screenshot 2026-12-07 162834" src="https://github.com/user-attachments/assets/13e45f52-5da5-451e-9784-650b7c2ae79d" />
+<img width="1917" height="1197" alt="Screenshot 2026-12-07 162721" src="https://github.com/user-attachments/assets/5e7c3d87-92ee-47e1-afdc-3a6b6e82007b" />
+<img width="1917" height="1197" alt="Screenshot 2026-12-07 162801" src="https://github.com/user-attachments/assets/534360b7-6111-4ba3-901c-67ec7d7219e8" />
 
 
 ### Result:
