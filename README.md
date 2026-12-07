@@ -27,10 +27,9 @@ for this purpose.
 
 
 ### Output:
-
-<img width="1917" height="1197" alt="Screenshot 2026-12-07 162834" src="https://github.com/user-attachments/assets/13e45f52-5da5-451e-9784-650b7c2ae79d" />
-<img width="1917" height="1197" alt="Screenshot 2026-12-07 162721" src="https://github.com/user-attachments/assets/5e7c3d87-92ee-47e1-afdc-3a6b6e82007b" />
-<img width="1917" height="1197" alt="Screenshot 2026-12-07 162801" src="https://github.com/user-attachments/assets/534360b7-6111-4ba3-901c-67ec7d7219e8" />
+<img width="1031" height="597" alt="image" src="https://github.com/user-attachments/assets/ab96c256-a7e2-4f1b-9ea4-76ae3765828c" />
+<img width="1027" height="572" alt="image" src="https://github.com/user-attachments/assets/811a4b06-990e-49b3-b660-d57d31de11bf" />
+<img width="1023" height="567" alt="image" src="https://github.com/user-attachments/assets/dbff13c2-3d53-45f5-9942-516007329463" />
 
 
 ### Result:
